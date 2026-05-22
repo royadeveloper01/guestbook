@@ -25,7 +25,7 @@ All contributors are required to abide by our [Code of Conduct](https://github.c
 ## All Contributors
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-350-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-351-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 ## ✨ Contributors
@@ -486,6 +486,9 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/OdaloV"><img src="https://avatars.githubusercontent.com/u/147773886?v=4?s=100" width="100px;" alt="Victoria Odalo"/><br /><sub><b>Victoria Odalo</b></sub></a><br /><a href="https://github.com/OpenSource-Community/guestbook/commits?author=OdaloV" title="Code">💻</a> <a href="https://github.com/OpenSource-Community/guestbook/commits?author=OdaloV" title="Documentation">📖</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/ABHIRAM3046"><img src="https://avatars.githubusercontent.com/u/123654476?v=4?s=100" width="100px;" alt="Abhiram Varma"/><br /><sub><b>Abhiram Varma</b></sub></a><br /><a href="https://github.com/OpenSource-Community/guestbook/commits?author=ABHIRAM3046" title="Code">💻</a> <a href="https://github.com/OpenSource-Community/guestbook/commits?author=ABHIRAM3046" title="Documentation">📖</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/zhanglaura1"><img src="https://avatars.githubusercontent.com/u/173205308?v=4?s=100" width="100px;" alt="Laura Zhang"/><br /><sub><b>Laura Zhang</b></sub></a><br /><a href="https://github.com/OpenSource-Community/guestbook/issues?q=author%3Azhanglaura1" title="Bug reports">🐛</a> <a href="#business-zhanglaura1" title="Business development">💼</a> <a href="https://github.com/OpenSource-Community/guestbook/commits?author=zhanglaura1" title="Code">💻</a> <a href="#data-zhanglaura1" title="Data">🔣</a> <a href="https://github.com/OpenSource-Community/guestbook/commits?author=zhanglaura1" title="Documentation">📖</a> <a href="https://github.com/OpenSource-Community/guestbook/commits?author=zhanglaura1" title="Tests">⚠️</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/royadeveloper01"><img src="https://avatars.githubusercontent.com/u/60024033?v=4?s=100" width="100px;" alt="Chimaobi Prince Chukwuemeka"/><br /><sub><b>Chimaobi Prince Chukwuemeka</b></sub></a><br /><a href="#question-royadeveloper01" title="Answering Questions">💬</a> <a href="#blog-royadeveloper01" title="Blogposts">📝</a> <a href="https://github.com/OpenSource-Community/guestbook/issues?q=author%3Aroyadeveloper01" title="Bug reports">🐛</a> <a href="https://github.com/OpenSource-Community/guestbook/commits?author=royadeveloper01" title="Code">💻</a> <a href="#infra-royadeveloper01" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a> <a href="#maintenance-royadeveloper01" title="Maintenance">🚧</a> <a href="#mentoring-royadeveloper01" title="Mentoring">🧑‍🏫</a> <a href="#plugin-royadeveloper01" title="Plugin/utility libraries">🔌</a></td>
     </tr>
   </tbody>
   <tfoot>
